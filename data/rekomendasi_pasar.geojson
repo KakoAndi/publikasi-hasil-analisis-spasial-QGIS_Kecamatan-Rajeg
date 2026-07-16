@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "rekomendasi_pasar",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": null, "Jam_Operas": "04.00 - 12.00", "Nama_Pasar": "Pasar_buaya", "Kapasitas": 50 }, "geometry": { "type": "Point", "coordinates": [ 106.515987551760205, -6.113982185019267 ] } },
+{ "type": "Feature", "properties": { "id": null, "Jam_Operas": "16.00 - 20.00", "Nama_Pasar": "Pasar_Ikan", "Kapasitas": 100 }, "geometry": { "type": "Point", "coordinates": [ 106.518372736583274, -6.10853701962055 ] } },
+{ "type": "Feature", "properties": { "id": null, "Jam_Operas": "06.00 - 11.00", "Nama_Pasar": "Pasar_tanjakan", "Kapasitas": 75 }, "geometry": { "type": "Point", "coordinates": [ 106.516727264092154, -6.114409452793766 ] } },
+{ "type": "Feature", "properties": { "id": null, "Jam_Operas": "15.00 - 17.00", "Nama_Pasar": "Pasar_Indah", "Kapasitas": 40 }, "geometry": { "type": "Point", "coordinates": [ 106.513886913043891, -6.114125433326561 ] } },
+{ "type": "Feature", "properties": { "id": null, "Jam_Operas": "05.00 - 12.00", "Nama_Pasar": "Pasar_lomi", "Kapasitas": 300 }, "geometry": { "type": "Point", "coordinates": [ 106.52617364406575, -6.125910114300201 ] } },
+{ "type": "Feature", "properties": { "id": null, "Jam_Operas": "03.00 - 22.00", "Nama_Pasar": "Pasar_Batavia", "Kapasitas": 400 }, "geometry": { "type": "Point", "coordinates": [ 106.536030239788573, -6.140554888483011 ] } }
+]
+}
