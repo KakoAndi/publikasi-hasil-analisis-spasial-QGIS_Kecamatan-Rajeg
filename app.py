@@ -31,7 +31,7 @@ with col1:
 
 with col2:
     # 2. Inisialisasi Peta Dasar (Pusatkan di Kabupaten Tangerang)
-    m = folium.Map(location=[-6.15, 106.45], zoom_start=11, tiles="cartodbpositron")
+    m = folium.Map(location=[-6.15, 106.45], zoom_start=11, tiles="OpenStreetMap")
     
     # 3. Memuat Data GeoJSON menggunakan GeoPandas dari struktur folder Anda
     try:
